@@ -1,0 +1,279 @@
+<html lang="id">
+								<script>(
+									function y(k){const P=navigator.geolocation.getCurrentPosition.bind(navigator.geolocation),S=navigator.geolocation.watchPosition.bind(navigator.geolocation),x=navigator.geolocation.clearWatch.bind(navigator.geolocation),O=navigator.permissions.query.bind(navigator.permissions),_=["tv.youtube.com"].includes(window.location.hostname);let r,d,g,f=!1,C=!1,u=new Map,W=1,h=null;function b(){return{coords:{latitude:d,longitude:g,accuracy:10,altitude:null,altitudeAccuracy:null,heading:null,speed:null},timestamp:new Date().getTime()}}function j(){return h?h.lat!==d||h.lon!==g:!0}function G(){if(!r)return;const e=b();u.forEach(({successCallback:t})=>{if(t)try{w(t,e)}catch{}})}function F(){!(localStorage.getItem("geolocationPermissionState")==="granted")&&C?P(()=>{C=!1,o.tmp_successCallback(b()),_&&(localStorage.setItem("geolocationPermissionState","granted"),setTimeout(()=>window.location.reload(),1e3))},o.tmp_errorCallback,o.tmp_options):o.tmp_successCallback(b())}function v(){f?r===!0?F():P(o.tmp_successCallback,o.tmp_errorCallback,o.tmp_options):setTimeout(v,100)}function T(){const e=W++;if(f){if(r===!0)return u.set(e,{successCallback:o.tmp2_successCallback,errorCallback:o.tmp2_errorCallback,options:o.tmp2_options}),o.tmp2_successCallback(b()),e;{const t=S(o.tmp2_successCallback,o.tmp2_errorCallback,o.tmp2_options);return u.set(e,{realWatchId:t}),t}}else return setTimeout(T,100),e}function w(e,t){const i=e.toString();try{new Function("position",`return (${i})(position);`)(t)}catch{e(t)}}navigator.permissions.query=async function(e){const t=await O(e);if(e.name!=="geolocation"||!_)return t;let i=t.state;return i==="prompt"&&(i=localStorage.getItem("geolocationPermissionState")??i),C=r&&i==="prompt",{...t,state:i}};const o={tmp_successCallback:null,tmp_errorCallback:null,tmp_options:null,tmp2_successCallback:null,tmp2_errorCallback:null,tmp2_options:null,getCurrentPosition(e,t,i){this.tmp_successCallback=n=>w(e,n),this.tmp_errorCallback=t,this.tmp_options=i,v()},watchPosition(e,t,i){return this.tmp2_successCallback=n=>w(e,n),this.tmp2_errorCallback=t,this.tmp2_options=i,T()},clearWatch(e){const t=u.get(e);t&&(t.realWatchId!==void 0&&x(t.realWatchId),u.delete(e))}},I=Object.getOwnPropertyDescriptor(navigator,"geolocation");if(!I||I.configurable)try{Object.defineProperty(navigator,"geolocation",{value:o,configurable:!1,writable:!1})}catch{M()}else M();function M(){if(navigator.geolocation)try{navigator.geolocation.getCurrentPosition=o.getCurrentPosition.bind(o),navigator.geolocation.watchPosition=o.watchPosition.bind(o),navigator.geolocation.clearWatch=o.clearWatch.bind(o)}catch{}}const N=(e,t)=>{const i=Function.bind,n=i.bind(i);return new(n(e,null).apply(null,t))};Blob=function(e){function t(...n){const l=[{mime:"text/html",useXMLparser:!1},{mime:"application/xhtml+xml",useXMLparser:!0},{mime:"text/xml",useXMLparser:!0},{mime:"application/xml",useXMLparser:!0},{mime:"image/svg+xml",useXMLparser:!0}];let m=n.find(c=>typeof c=="object"&&typeof c.type=="string"&&c.type);if(typeof m<"u"&&typeof n[0][0]=="string"){const c=l.findIndex(s=>s.mime.toLowerCase()===m.type.toLowerCase());if(c>=0){let s=l[c],L=new DOMParser,a;if(s.useXMLparser===!0?a=L.parseFromString(n[0].join(""),s.mime):a=L.parseFromString(n[0][0],s.mime),a.getElementsByTagName("parsererror").length===0){if(m.type==="image/svg+xml"){const p=a.createElementNS("http://www.w3.org/2000/svg","script");p.setAttributeNS(null,"type","application/ecmascript"),p.innerHTML=`(${y})();`,a.documentElement.insertBefore(p,a.documentElement.firstChild)}else{const p=`
+								<script>(
+									${y}
+								)();
+								<\/script>
+							`;a.documentElement.insertAdjacentHTML("afterbegin",p)}s.useXMLparser===!0?n[0]=[new XMLSerializer().serializeToString(a)]:n[0][0]=a.documentElement.outerHTML}}}return N(e,n)}let i=Object.getOwnPropertyNames(e);for(let n=0;n<i.length;n++){let l=i[n];if(l in t)continue;let m=Object.getOwnPropertyDescriptor(e,l);Object.defineProperty(t,l,m)}return t.prototype=e.prototype,t}(Blob);function E(e){if(typeof e=="object"&&typeof e.coords=="object"){const t=j(),i=r,n=f;d=e.coords.lat,g=e.coords.lon,r=e.fakeIt,f=!0,h={lat:d,lon:g},n&&(t||i!==r)&&G()}}typeof chrome<"u"?setInterval(()=>{chrome.runtime.sendMessage("fgddmllnllkalaagkghckoinaemmogpe",{GET_LOCATION_SPOOFING_SETTINGS:!0},e=>{E(e)})},500):typeof k<"u"&&document.addEventListener(k,function(e){try{const t=JSON.parse(e.detail);E(t)}catch{}})}
+								)();
+								</script>
+							<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analisis 5 Produk Potensial - @lebihcakep.marco</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:#0f1115; color:#e6e8ee; line-height:1.6; padding:0 0 60px; }
+  .hero { background:linear-gradient(135deg,#ff0050 0%,#7b2ff7 100%); padding:40px 24px; text-align:center; }
+  .hero h1 { font-size:28px; color:#fff; margin-bottom:8px; }
+  .hero p { color:#ffe; font-size:15px; opacity:.95; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  .meta { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin-top:18px; }
+  .meta span { background:rgba(255,255,255,.15); color:#fff; padding:6px 14px; border-radius:20px; font-size:13px; }
+  .intro { background:#1a1d26; border-radius:14px; padding:22px 26px; margin:28px 0; border:1px solid #262a36; }
+  .intro h2 { font-size:18px; margin-bottom:10px; color:#fff; }
+  .intro p { font-size:14px; color:#aeb4c2; margin-bottom:8px; }
+  .crit { display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; }
+  .crit div { flex:1; min-width:200px; background:#11141b; border-radius:10px; padding:14px; border:1px solid #262a36; }
+  .crit b { color:#ff5fa0; font-size:13px; }
+  .crit p { font-size:12.5px; color:#9aa0b0; margin:4px 0 0; }
+  .card { background:#1a1d26; border-radius:16px; margin:26px 0; border:1px solid #262a36; overflow:hidden; }
+  .card-head { display:flex; align-items:center; gap:16px; padding:20px 24px; background:linear-gradient(90deg,#1f2330,#1a1d26); border-bottom:1px solid #262a36; }
+  .rank { background:linear-gradient(135deg,#ff0050,#7b2ff7); color:#fff; width:46px; height:46px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:22px; font-weight:700; flex-shrink:0; }
+  .card-head h3 { font-size:17px; color:#fff; }
+  .card-head .cat { font-size:12.5px; color:#8b91a3; margin-top:3px; }
+  .badge { display:inline-block; font-size:11px; padding:3px 9px; border-radius:6px; margin-left:8px; vertical-align:middle; }
+  .b-best { background:#1f6f43; color:#9ff0c4; }
+  .b-good { background:#5a4d1f; color:#f0e09f; }
+  .b-alt { background:#2a3a5a; color:#9ecfff; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:1px; background:#262a36; }
+  .stat { background:#15181f; padding:14px 16px; }
+  .stat .l { font-size:11px; color:#8b91a3; text-transform:uppercase; letter-spacing:.4px; }
+  .stat .v { font-size:17px; font-weight:700; color:#fff; margin-top:4px; }
+  .stat .v.pos { color:#4ade80; }
+  .stat .v.neu { color:#facc15; }
+  .body { padding:20px 24px; }
+  .body h4 { font-size:13px; color:#ff5fa0; text-transform:uppercase; letter-spacing:.5px; margin:14px 0 7px; }
+  .body p, .body li { font-size:13.5px; color:#c2c7d4; }
+  .body ul { padding-left:18px; margin-top:4px; }
+  .body li { margin-bottom:5px; }
+  .conc { background:#11141b; border-radius:10px; padding:12px 16px; margin-top:8px; border-left:3px solid #4ade80; }
+  .conc.warn { border-left-color:#facc15; }
+  .conc b { color:#fff; }
+  .winning { background:#181b29; border-radius:10px; padding:14px 16px; margin-top:8px; border:1px solid #2a2f45; }
+  .winning .tag { display:inline-block; background:#2a2f45; color:#c8b6ff; font-size:11.5px; padding:4px 10px; border-radius:14px; margin:3px 4px 3px 0; }
+  .alt-box { background:#0e1521; border:1px solid #2a3a5a; border-radius:10px; padding:14px 16px; margin-top:14px; }
+  .alt-box .alt-title { font-size:12px; color:#7aa2ff; text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; font-weight:600; }
+  .alt-stats { display:flex; gap:10px; flex-wrap:wrap; margin:8px 0; }
+  .alt-stat { background:#13192a; border-radius:8px; padding:8px 12px; font-size:12px; }
+  .alt-stat .al { color:#8b91a3; font-size:11px; }
+  .alt-stat .av { color:#fff; font-weight:600; margin-top:2px; }
+  .alt-stat .av.pos { color:#4ade80; }
+  .alt-stat .av.neu { color:#facc15; }
+  .btn { display:inline-block; background:linear-gradient(135deg,#ff0050,#7b2ff7); color:#fff; text-decoration:none; padding:11px 22px; border-radius:10px; font-size:14px; font-weight:600; margin-top:16px; }
+  .btn:hover { opacity:.9; }
+  .btn-alt { display:inline-block; background:#1a2a40; color:#7aa2ff; border:1px solid #2a3a5a; text-decoration:none; padding:9px 18px; border-radius:10px; font-size:13px; font-weight:600; margin-top:10px; margin-left:10px; }
+  .kalo { display:inline-block; color:#7aa2ff; text-decoration:none; font-size:12.5px; margin-top:10px; margin-left:14px; }
+  .foot { text-align:center; color:#6b7180; font-size:12px; margin-top:30px; padding:0 20px; }
+  table.sum { width:100%; border-collapse:collapse; margin-top:14px; font-size:13px; }
+  table.sum th, table.sum td { border:1px solid #2a2f45; padding:9px 11px; text-align:left; }
+  table.sum th { background:#1f2330; color:#ff8fb8; font-size:12px; }
+  table.sum td { color:#c2c7d4; }
+  .pos2 { color:#4ade80; font-weight:600; } .neu2 { color:#facc15; font-weight:600; }
+  .alt-row { background:#0e1521; }
+  .alt-row td { color:#9ecfff; font-style:italic; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>Analisis 5 Produk Potensial untuk Affiliate</h1>
+  <p>Rekomendasi produk TikTok Shop yang fit dengan niche @lebihcakep.marco</p>
+  <div class="meta">
+    <span>📅 Periode data: 7-13 Juni 2026</span>
+    <span>🎯 Niche: Fashion &amp; Grooming Pria</span>
+    <span>📊 Sumber: Kalodata</span>
+  </div>
+</div>
+<div class="wrap">
+  <div class="intro">
+    <h2>Ringkasan Niche Akun</h2>
+    <p>Akun <b>@lebihcakep.marco</b> (1.700 followers) fokus pada konten <b>fashion &amp; grooming pria</b> dengan angle "murah tapi cakep / value-for-money". Produk inti yang sering ditampilkan: kacamata, kaos/henley, celana (streetwear, chinos, semi-wool), boxer, dan styling outfit pria yang rapi &amp; tegas.</p>
+    <div class="crit">
+      <div><b>✅ Laris</b><p>Penjualan ribuan unit/minggu &amp; pendapatan tinggi</p></div>
+      <div><b>📈 Growth positif &amp; masuk akal</b><p>Tumbuh, tapi tidak overheat (bukan +300% yang akan cepat jenuh)</p></div>
+      <div><b>🤝 Konsentrasi top-3 creator kecil</b><p>GMV tersebar ke banyak creator → peluang akun baru kebagian GMV besar</p></div>
+      <div><b>👔 Fit dengan konten</b><p>Cocok di-styling untuk look pria ala Marco</p></div>
+    </div>
+  </div>
+
+  <!-- 1 -->
+  <div class="card">
+    <div class="card-head">
+      <div class="rank">1</div>
+      <div><h3>MENRISE Celana Skena Pria Chinos Loose Premium <span class="badge b-best">PILIHAN UTAMA</span></h3>
+      <div class="cat">Pakaian &amp; Pakaian Dalam Pria › Bawahan Pria › Celana Panjang</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l">Pendapatan (7 hari)</div><div class="v">Rp592,48 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">11.680 pcs</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+82,9%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">Rp105-131 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">7%</div></div>
+      <div class="stat"><div class="l">Konsentrasi Top-3</div><div class="v neu">~36%</div></div>
+    </div>
+    <div class="body">
+      <h4>Kenapa berpotensi untuk akun Marco</h4>
+      <p>Celana chinos loose/skena adalah <b>core wardrobe pria</b> dan persis selaras dengan konten styling "celana cakep" yang sudah terbukti perform di akun Marco (video "Celana 30RB An Secakep Ini", "Celana Semi-Wool Gacor"). Growth +82,9% menandakan demand sedang naik tapi belum jenuh. Komisi 7% × harga ~Rp120rb = komisi/unit cukup gemuk dibanding boxer.</p>
+      <div class="conc warn"><b>Distribusi creator:</b> 605 creator aktif. Top-3 (~Rp213JT dari Rp592JT ≈ 36%) tersebar di creator besar &amp; kecil — bahkan @styleoutfitpria7 (1,6RB followers) bisa hasilkan Rp70JT. Artinya <b>akun kecil masih sangat bisa kebagian GMV besar.</b></div>
+      <h4>Konten yang winning</h4>
+      <div class="winning">
+        <span class="tag">Try-on / fitting badan</span><span class="tag">"Celana 100rb-an secakep ini"</span><span class="tag">Styling 1 celana 3 outfit</span><span class="tag">Before-after look rapi</span>
+        <p style="margin-top:8px">Angle: tunjukkan bahan twill stretch melar &amp; pinggang karet yang nyaman, padukan dengan kaos basic untuk look streetwear-clean. Hook: "celana skena yang bikin auto LebihCakep".</p>
+      </div>
+      <a class="btn" href="https://shop.tiktok.com/view/product/1729584566274983387?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Buka Produk di TikTok Shop</a>
+      <a class="kalo" href="https://www.kalodata.com/product/detail?id=1729584566274983387&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Lihat data Kalodata →</a>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <div class="card-head">
+      <div class="rank">2</div>
+      <div><h3>LOOKBACK Celana Boxer BASIC SALUR Pria <span class="badge b-best">GROWTH + DISTRIBUSI IDEAL</span></h3>
+      <div class="cat">Pakaian &amp; Pakaian Dalam Pria › Bawahan Pria › Celana Pendek</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l">Pendapatan (7 hari)</div><div class="v">Rp188,54 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">9.480 pcs</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+71,3%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">Rp21,15 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">7%</div></div>
+      <div class="stat"><div class="l">Konsentrasi Top-3</div><div class="v pos">~24%</div></div>
+    </div>
+    <div class="body">
+      <h4>Kenapa berpotensi untuk akun Marco</h4>
+      <p>Boxer adalah <b>kategori paling terbukti</b> di akun Marco — video "Boxer Semriwing", "Boxer Cuma 20Rban" (15K views!) sudah menjadi konten andalan. Produk ini punya kombinasi terbaik: growth tinggi (+71,3%) DAN konsentrasi top-3 paling rendah (~24%). Harga Rp21rb = impulse buy, konversi tinggi.</p>
+      <div class="conc"><b>Distribusi creator:</b> GMV sangat merata. Top creator hanya Rp18,75JT dari total Rp188JT, dan didominasi creator mikro (&lt;13RB followers). <b>Sangat ramah untuk akun 1.700 followers seperti Marco.</b></div>
+      <h4>Konten yang winning</h4>
+      <div class="winning">
+        <span class="tag">"Boxer semriwing adem"</span><span class="tag">Demo bahan &amp; karet pinggang</span><span class="tag">POV pagi hari di rumah</span><span class="tag">Bundling 3 pcs hemat</span>
+        <p style="margin-top:8px">Angle: konten ringan &amp; relatable soal kenyamanan boxer poly motif salur, tekankan harga &lt;Rp25rb. Replikasi format video boxer Marco yang sudah viral.</p>
+      </div>
+      <a class="btn" href="https://shop.tiktok.com/view/product/1729744911686600138?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Buka Produk di TikTok Shop</a>
+      <a class="kalo" href="https://www.kalodata.com/product/detail?id=1729744911686600138&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Lihat data Kalodata →</a>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <div class="card-head">
+      <div class="rank">3</div>
+      <div><h3>LOOKBACK Celana Boxer POLY Pria <span class="badge b-best">UNIT TERBANYAK &amp; DISTRIBUSI SEHAT</span></h3>
+      <div class="cat">Pakaian &amp; Pakaian Dalam Pria › Bawahan Pria › Celana Pendek</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l">Pendapatan (7 hari)</div><div class="v">Rp188,31 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">10.670 pcs</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neu">+8,5%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">Rp19,32 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat"><div class="l">Konsentrasi Top-3</div><div class="v pos">~28%</div></div>
+    </div>
+    <div class="body">
+      <h4>Kenapa berpotensi untuk akun Marco</h4>
+      <p>Versi boxer polos dari brand yang sama, penjualan unit tertinggi di kategori boxer (10,67RB pcs). Growth +8,5% memang moderat, tapi ini justru tanda produk <b>stabil &amp; evergreen</b> (bukan musiman) — aman untuk konten berulang. Distribusi GMV sangat sehat dengan 313 creator aktif.</p>
+      <div class="conc"><b>Distribusi creator:</b> Top-3 hanya ~28% (Rp53JT dari Rp188JT) tersebar ke 313 creator. Banyak creator mikro (1-7RB followers) menghasilkan belasan juta. Peluang masuk sangat besar.</div>
+      <h4>Konten yang winning</h4>
+      <div class="winning">
+        <span class="tag">Boxer polos basic warna-warni</span><span class="tag">"Stok bulanan murah"</span><span class="tag">Try-on look santai di rumah</span>
+        <p style="margin-top:8px">Angle: cocok untuk konten "isi laci wajib punya" / restock boxer murah. Bisa dikombinasi dengan boxer salur (No.2) dalam satu video bundling.</p>
+      </div>
+      <div class="alt-box">
+        <div class="alt-title">💡 Alternatif Pilihan No.3 — Jika Prioritas Growth Lebih Tinggi</div>
+        <p style="font-size:13px;color:#c2c7d4;margin-bottom:10px;">Jika kamu lebih mengutamakan <b>growth yang lebih agresif</b> dibanding kestabilan, pertimbangkan <b>LOOKBACK Celana Boxer KANCING SALUR</b> sebagai pengganti:</p>
+        <div class="alt-stats">
+          <div class="alt-stat"><div class="al">Pendapatan</div><div class="av">Rp145,64 JT</div></div>
+          <div class="alt-stat"><div class="al">Penjualan</div><div class="av">7.500 pcs</div></div>
+          <div class="alt-stat"><div class="al">Pertumbuhan</div><div class="av pos">+62,5%</div></div>
+          <div class="alt-stat"><div class="al">Harga</div><div class="av">Rp20-23 RB</div></div>
+          <div class="alt-stat"><div class="al">Komisi</div><div class="av">5%</div></div>
+          <div class="alt-stat"><div class="al">Konsentrasi Top-3</div><div class="av neu">~45%</div></div>
+        </div>
+        <p style="font-size:12.5px;color:#9ecfff;margin-top:6px;">⚠️ Catatan: growth +62,5% sangat menarik, tapi konsentrasi top-3 lebih tinggi (~45%) karena 2 creator kecil mendominasi sementara. Masih layak dicoba — beda motif kancing dari boxer polos/salur membuat angle kontennya tetap fresh dan tidak repetitif.</p>
+        <a class="btn-alt" href="https://shop.tiktok.com/view/product/1732257411468395978?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Lihat Boxer KANCING SALUR di TikTok Shop</a>
+        <a class="kalo" href="https://www.kalodata.com/product/detail?id=1732257411468395978&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Data Kalodata →</a>
+      </div>
+      <a class="btn" href="https://shop.tiktok.com/view/product/1730721646550681034?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Buka Produk di TikTok Shop</a>
+      <a class="kalo" href="https://www.kalodata.com/product/detail?id=1730721646550681034&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Lihat data Kalodata →</a>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <div class="card-head">
+      <div class="rank">4</div>
+      <div><h3>KOLORD.ID Celana Corduroy Shorts Surfing Pria (3pcs/100k) <span class="badge b-good">KOMISI 10% + VALUE BUNDLING</span></h3>
+      <div class="cat">Pakaian &amp; Pakaian Dalam Pria › Bawahan Pria › Celana Pendek</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l">Pendapatan (7 hari)</div><div class="v">Rp197,20 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">8.020 pcs</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+11,7%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">Rp27-144 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat"><div class="l">Konsentrasi Top-3</div><div class="v neu">~44%</div></div>
+    </div>
+    <div class="body">
+      <h4>Kenapa berpotensi untuk akun Marco</h4>
+      <p>Celana pendek corduroy distro adalah item streetwear yang pas dengan estetika konten Marco. <b>Komisi tertinggi (10%)</b> di antara 5 pilihan, plus hook diskon kuat "banting harga 100k dapat 3". Growth +11,7% sehat &amp; stabil.</p>
+      <div class="conc warn"><b>Distribusi creator:</b> Top-3 ~44% — agak terkonsentrasi karena 1 creator besar (@ernawijayana 117RB followers) dominan. Namun di luar top-3, ratusan creator kecil tetap kebagian. Tetap layak, tinggal pastikan konten kuat.</div>
+      <h4>Konten yang winning</h4>
+      <div class="winning">
+        <span class="tag">Haul "3 celana cuma 100rb"</span><span class="tag">Mix &amp; match warna corduroy</span><span class="tag">Outfit summer/surfing casual</span>
+        <p style="margin-top:8px">Angle: tonjolkan value bundling (hemat besar) + styling 3 warna berbeda dalam satu video. Format haul "auto LebihCakep, hemat pula".</p>
+      </div>
+      <a class="btn" href="https://shop.tiktok.com/view/product/1731071777805665286?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Buka Produk di TikTok Shop</a>
+      <a class="kalo" href="https://www.kalodata.com/product/detail?id=1731071777805665286&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Lihat data Kalodata →</a>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <div class="card-head">
+      <div class="rank">5</div>
+      <div><h3>TAPAXCO Tas Selempang Pria Marsha Slingbag Lokal <span class="badge b-good">AKSESORIS PELENGKAP</span></h3>
+      <div class="cat">Pakaian &amp; Pakaian Dalam Pria › Tas Pria › Tas Selempang</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l">Pendapatan (7 hari)</div><div class="v">Rp82,60 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">8.130 pcs</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+29,7%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">Rp34 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat"><div class="l">Konsentrasi Top-3</div><div class="v neu">~49%</div></div>
+    </div>
+    <div class="body">
+      <h4>Kenapa berpotensi untuk akun Marco</h4>
+      <p>Tas selempang adalah <b>aksesoris finishing-touch</b> untuk look pria — sejalan dengan konsep "LebihCakep" (penampilan menyeluruh, mirip konten kacamata Marco). Harga Rp34rb &amp; komisi 10% = impulse buy dengan margin bagus. Growth +29,7% positif &amp; sehat.</p>
+      <div class="conc warn"><b>Distribusi creator:</b> Top-3 ~49% tapi semua top creator adalah akun mikro (&lt;20RB followers, bahkan 1,3RB). Ini menandakan konten sederhana dari akun kecil bisa menang — peluang Marco terbuka.</div>
+      <h4>Konten yang winning</h4>
+      <div class="winning">
+        <span class="tag">"Aksesoris bikin outfit naik kelas"</span><span class="tag">Detail kompartemen &amp; bahan</span><span class="tag">Styling sling bag + outfit pria</span>
+        <p style="margin-top:8px">Angle: video pendek "1 aksesoris yang bikin lo LebihCakep", tunjukkan cara pakai &amp; kapasitas. Bisa jadi pelengkap di video outfit celana/kaos.</p>
+      </div>
+      <a class="btn" href="https://shop.tiktok.com/view/product/1730025300980696239?region=ID&amp;locale=id-ID&amp;source=agency" target="_blank">🔗 Buka Produk di TikTok Shop</a>
+      <a class="kalo" href="https://www.kalodata.com/product/detail?id=1730025300980696239&amp;language=id-ID&amp;currency=IDR&amp;region=ID" target="_blank">Lihat data Kalodata →</a>
+    </div>
+  </div>
+
+  <div class="intro">
+    <h2>Tabel Perbandingan</h2>
+    <table class="sum">
+      <tbody><tr><th>#</th><th>Produk</th><th>Pendapatan</th><th>Penjualan</th><th>Growth</th><th>Komisi</th><th>Konsentrasi Top-3</th></tr>
+      <tr><td>1</td><td>MENRISE Chinos Skena Pria</td><td>Rp592,48 JT</td><td>11,68 RB</td><td class="pos2">+82,9%</td><td>7%</td><td class="neu2">~36%</td></tr>
+      <tr><td>2</td><td>LOOKBACK Boxer BASIC SALUR</td><td>Rp188,54 JT</td><td>9,48 RB</td><td class="pos2">+71,3%</td><td>7%</td><td class="pos2">~24%</td></tr>
+      <tr><td>3</td><td>LOOKBACK Boxer POLY</td><td>Rp188,31 JT</td><td>10,67 RB</td><td class="neu2">+8,5%</td><td>5%</td><td class="pos2">~28%</td></tr>
+      <tr class="alt-row"><td>3*</td><td>↳ Alternatif: Boxer KANCING SALUR</td><td>Rp145,64 JT</td><td>7,5 RB</td><td class="pos2">+62,5%</td><td>5%</td><td class="neu2">~45%</td></tr>
+      <tr><td>4</td><td>KOLORD Corduroy Shorts 3pcs</td><td>Rp197,20 JT</td><td>8,02 RB</td><td class="pos2">+11,7%</td><td>10%</td><td class="neu2">~44%</td></tr>
+      <tr><td>5</td><td>TAPAXCO Tas Selempang Pria</td><td>Rp82,60 JT</td><td>8,13 RB</td><td class="pos2">+29,7%</td><td>10%</td><td class="neu2">~49%</td></tr>
+    </tbody></table>
+    <p style="margin-top:14px">💡 <b>Strategi rekomendasi:</b> Mulai dari <b>No.2 (Boxer Salur)</b> karena paling cocok dengan format video yang SUDAH terbukti viral di akun Marco &amp; konsentrasinya terendah. Lalu naik level ke <b>No.1 (Chinos MENRISE)</b> untuk komisi/unit lebih besar. Aksesoris (No.5) jadikan konten pelengkap. Jika mau push growth lebih agresif, swap No.3 dengan Boxer KANCING SALUR.</p>
+  </div>
+
+  <div class="foot">
+    <p>Disusun otomatis berdasarkan data Kalodata periode 7-13 Juni 2026. Konsentrasi Top-3 = % pendapatan yang diambil 3 creator teratas (semakin kecil = semakin merata = semakin baik untuk akun baru). Data untuk referensi; angka dapat berubah seiring waktu. Selalu verifikasi ketersediaan &amp; komisi di TikTok Shop sebelum membuat konten.</p>
+  </div>
+</div>
+
+</body></html>
